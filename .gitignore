@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+artifacts/
+*.log
+*.tmp
+TestResults/
+*.pfx
+*.snk
+.env
+Thumbs.db
+.DS_Store
